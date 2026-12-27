@@ -4,11 +4,11 @@
 
 ## About Me
 
-- Shanghai student
-
+- 🌏 Based in Shanghai, China
+  
 ## Open Source
 
-Not yet
+Active on GitHub OSS projects
 
 ## Tech Stack
 
@@ -21,7 +21,7 @@ Languages "Chinese"
 
 ## Featured Projects
 
-vevry WIP
+Something interesting.
 
 ## GitHub Stats
 
@@ -30,4 +30,6 @@ vevry WIP
 
 ## Contact
 
-to be added
+Website:[Web](https://lsblog.top)
+Telegram:[Telegram](https://t.me/ganhuolong)
+Email:[Email](mailto:lucaschen2025@lsblog.top)
